@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="David Flook - Personal Website">
+    <title>David Flook</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">David Flook</div>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#interests" class="nav-link">Interests</a></li>
+                <li><a href="#jokes" class="nav-link">Jokes</a></li>
+                <li><a href="#books" class="nav-link">Books</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-image-container">
+                <img src="image.jpg" alt="David Flook" class="hero-image">
+            </div>
+            <h1 class="hero-title">David Flook</h1>
+            <p class="hero-subtitle">History Enthusiast • Book Lover • Community Helper</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p class="about-text">
+                    G'day! I'm David Flook, and I'm passionate about learning and exploring the world around me. 
+                    Whether it's diving deep into history books, especially war history, or watching fascinating 
+                    documentaries, I'm always eager to expand my knowledge.
+                </p>
+                <p class="about-text">
+                    I'm also actively involved in my local cricket club, helping out by storing all the cricket 
+                    bags during the off season. It's a small way to give back to the community I love.
+                </p>
+                <div class="fun-fact">
+                    <span class="fun-fact-icon">🏏</span>
+                    <p class="fun-fact-text">
+                        <strong>Fun Fact:</strong> I once broke both wrists while climbing a cricket net! 
+                        That's dedication (or perhaps a lesson in being more careful)!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interests Section -->
+    <section id="interests" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">My Interests</h2>
+            <div class="interests-grid">
+                <div class="interest-card">
+                    <div class="interest-icon">📚</div>
+                    <h3 class="interest-title">Reading Books</h3>
+                    <p class="interest-description">
+                        I love getting lost in a good book, especially historical accounts and war history. 
+                        There's something fascinating about understanding the past.
+                    </p>
+                </div>
+                <div class="interest-card">
+                    <div class="interest-icon">⚔️</div>
+                    <h3 class="interest-title">War History</h3>
+                    <p class="interest-description">
+                        War history is a particular passion of mine. I find the strategies, stories, and 
+                        human experiences from historical conflicts deeply compelling.
+                    </p>
+                </div>
+                <div class="interest-card">
+                    <div class="interest-icon">🎬</div>
+                    <h3 class="interest-title">Documentaries</h3>
+                    <p class="interest-description">
+                        Watching interesting documentaries is one of my favorite ways to learn. There's 
+                        always something new to discover about our world.
+                    </p>
+                </div>
+                <div class="interest-card">
+                    <div class="interest-icon">🏏</div>
+                    <h3 class="interest-title">Cricket Club</h3>
+                    <p class="interest-description">
+                        I help out with the local cricket club by storing all the cricket bags during 
+                        the off season. Community involvement is important to me.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Australian Jokes Section -->
+    <section id="jokes" class="section">
+        <div class="container">
+            <h2 class="section-title">Aussie Jokes</h2>
+            <p class="section-subtitle">Tap the button below for a laugh!</p>
+            <div class="joke-container">
+                <div class="joke-display" id="jokeDisplay">
+                    <p class="joke-text">Ready for a laugh? Tap the button below!</p>
+                </div>
+                <button class="joke-button" id="jokeButton">
+                    <span class="button-text">Tell Me a Joke!</span>
+                    <span class="button-icon">😂</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommended Books Section -->
+    <section id="books" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Recommended Books</h2>
+            <p class="section-subtitle">Some of my favorite reads, especially on war history</p>
+            <div class="books-container">
+                <div class="book-filters">
+                    <button class="filter-button active" data-filter="all">All</button>
+                    <button class="filter-button" data-filter="war">War History</button>
+                    <button class="filter-button" data-filter="general">General History</button>
+                    <button class="filter-button" data-filter="other">Other</button>
+                </div>
+                <div class="books-grid" id="booksGrid">
+                    <!-- Books will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">&copy; 2024 David Flook. Built with passion for learning and sharing.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
